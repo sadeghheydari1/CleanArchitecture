@@ -1,0 +1,36 @@
+.settings_page_whatsapp-notifications {
+    direction: rtl;
+}
+
+.settings_page_whatsapp-notifications h2 {
+    font-family: 'Tahoma', sans-serif;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.settings_page_whatsapp-notifications .form-table {
+    margin-top: 0;
+}
+
+.settings_page_whatsapp-notifications .form-table th,
+.settings_page_whatsapp-notifications .form-table td {
+    padding: 15px;
+}
+
+.settings_page_whatsapp-notifications .form-table th {
+    width: 150px;
+}
+
+.settings_page_whatsapp-notifications .settings-section {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.settings_page_whatsapp-notifications .settings-section h3 {
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
